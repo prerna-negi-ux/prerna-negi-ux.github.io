@@ -89,6 +89,9 @@ button{font-family:inherit}
 .work .brief{display:block;max-height:0;opacity:0;overflow:hidden;margin-top:0;max-width:560px;font-size:clamp(13px,1.2vw,14.5px);line-height:1.5;color:#555;transition:max-height .45s ease,opacity .3s ease,margin-top .3s ease}
 .work:hover .brief,.work:focus-visible .brief{max-height:96px;opacity:1;margin-top:8px}
 @media (prefers-reduced-motion:reduce){.work .brief{transition:none}}
+.work{padding:clamp(6px,1.1vh,12px) 16px}
+#work .work .serif{font-size:clamp(19px,2vw,25px)!important}
+.card[data-i="2"] h2.serif{font-size:clamp(30px,3.4vw,46px)!important;margin-bottom:clamp(10px,1.8vh,18px)!important}
 .work .go{width:36px;height:36px;border-radius:50%;background:#1c1a17;color:#fff;display:flex;align-items:center;justify-content:center}
 
 /* nav */
@@ -2612,12 +2615,12 @@ button{font-family:inherit}
     { years: '2015 – 2020', name: 'B.Arch' }
   ];
   var work = [
-    { n: '01', title: 'Next Gen Assessment', k: 'ng', b: 'A conversational assessment for hiring at scale, where the candidate talks with the test instead of filling one in. I designed the candidate and recruiter experience, from research to hi-fi screens.', meta: '2025 · Conversational AI' },
-    { n: '02', title: 'Bob the Builder', k: 'bob', b: 'A 2-day hackathon that turned a 60-page branding spec into a conversation, reframing “fix the branding tool” as “fix the speed of shipping.” I led the product and UX thinking.', meta: '2024 · Top 10 of 100 submissions' },
-    { n: '03', title: 'Making assessments fair', k: 'fair', b: 'Fair proctoring and identity verification for SHL’s assessments, designed with a senior product manager: catching the cheat, not the honest candidate.', meta: '2024 · Proctoring + ID verification' },
-    { n: '04', title: 'Google Pay: spending heads-up', k: 'gpay', b: 'A self-initiated concept study: spending awareness at the moment of payment, grounded in published research on UPI behaviour. Awareness for everyone, friction only for those who opt in.', meta: '2026 · Concept study · Fintech' },
-    { n: '05', title: 'IMSOM', k: 'imsom', b: 'A redesigned ticket-booking site for Indian classical music, plus a CMS so a small volunteer team can run events without a developer. Ticket bookings rose 30%.', meta: '2023 · Web platform + CMS' },
-    { n: '06', title: 'Freshpik', k: 'fresh', b: 'At 02 June Design Studio, I helped shape Reliance’s ultra-premium grocery store at Jio World Drive, Mumbai, where shopping is theatrical, informed and seamless.', meta: '2021 · Spatial + retail' }
+    { n: '01', title: 'Next Gen Assessment', k: 'ng', b: 'A conversational assessment for hiring at scale, where the candidate talks with the test instead of filling one in. I designed the candidate and recruiter experience, from research to hi-fi screens.', meta: 'An AI agent that interviews candidates, designed so every turn is clear' },
+    { n: '02', title: 'Bob the Builder', k: 'bob', b: 'A 2-day hackathon that turned a 60-page branding spec into a conversation, reframing “fix the branding tool” as “fix the speed of shipping.” I led the product and UX thinking.', meta: 'An AI agent that turns a 60-page branding spec into a conversation' },
+    { n: '03', title: 'Making assessments fair', k: 'fair', b: 'Fair proctoring and identity verification for SHL’s assessments, designed with a senior product manager: catching the cheat, not the honest candidate.', meta: 'Proctoring and ID checks that catch the cheat, not the honest candidate' },
+    { n: '04', title: 'Google Pay: spending heads-up', k: 'gpay', b: 'A self-initiated concept study: spending awareness at the moment of payment, grounded in published research on UPI behaviour. Awareness for everyone, friction only for those who opt in.', meta: 'Concept study: a spending heads-up at the moment of payment' },
+    { n: '05', title: 'IMSOM', k: 'imsom', b: 'A redesigned ticket-booking site for Indian classical music, plus a CMS so a small volunteer team can run events without a developer. Ticket bookings rose 30%.', meta: 'Ticket booking and a CMS for Indian classical music, with bookings up 30%' },
+    { n: '06', title: 'Freshpik', k: 'fresh', b: 'At 02 June Design Studio, I helped shape Reliance’s ultra-premium grocery store at Jio World Drive, Mumbai, where shopping is theatrical, informed and seamless.', meta: 'Spatial and retail design for an ultra-premium grocery store' }
   ];
 
   document.getElementById('study').innerHTML = study.map(function (s) {
